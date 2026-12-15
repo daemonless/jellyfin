@@ -19,14 +19,58 @@ Volunteer-built media solution that puts you in control — stream to any device
 | **Source** | [https://github.com/jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) |
 | **Website** | [https://jellyfin.org/](https://jellyfin.org/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **FreeBSD Latest**. Jellyfin plus the jellyfin-ffmpeg7 package (not in quarterly). | Most users — recommended. |
-| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+## FFmpeg vs. Jellyfin-FFmpeg
+
+This image includes both standard `ffmpeg` and `jellyfin-ffmpeg`. By default,
+it uses `jellyfin-ffmpeg` (via the `FFMPEG_PATH` environment variable).
+
+**Why use jellyfin-ffmpeg?**
+While raw encoding performance is similar, `jellyfin-ffmpeg` includes critical
+patches for **HDR to SDR tone mapping** (specifically the `tonemapx` filter).
+Stock FFmpeg lacks a proper BT.2390 implementation, which results in "washed
+out" or blown-out colors when serving HDR10 content to SDR displays.
+
+**Port Status**
+Both `jellyfin` and `jellyfin-ffmpeg` (v8) are installed from the official
+FreeBSD ports tree (`/usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg`). For
+backwards compatibility, `/usr/local/bin/jellyfin-ffmpeg` is symlinked to
+the v8 binary.
+
+## Hardware Acceleration (VAAPI)
+
+Intel iGPU hardware transcoding is supported via VAAPI. The image includes
+`libva`, `libva-intel-media-driver`, and `gmmlib`.
+
+**Host setup required** — the GPU must be enabled and a devfs ruleset must
+expose the DRI devices into the jail:
+
+1. Install the DRM kernel module and firmware:
+   ```
+   pkg install drm-kmod libva-intel-media-driver gmmlib
+   echo 'kld_list="i915kms"' >> /etc/rc.conf
+   kldload i915kms
+   ```
+
+2. Add a devfs ruleset to `/etc/devfs.rules`:
+   ```
+   [devfsrules_jails_gpu=61182]
+   add include $devfsrules_hide_all
+   add include $devfsrules_unhide_basic
+   add include $devfsrules_unhide_login
+   add path 'bpf*' unhide
+   add path 'dri' unhide
+   add path 'dri/*' unhide mode 0666
+   add path 'drm*' unhide mode 0666
+   ```
+
+3. Configure the jail to use ruleset `61182` and enable `allow.mlock`
+   (already set in the example compose above).
+
+4. In Jellyfin: **Dashboard → Playback → Transcoding** → set Hardware
+   acceleration to **VAAPI**, device `/dev/dri/renderD128`.
 
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -42,7 +86,7 @@ services:
       - PUID=1000  # User ID for the application process
       - PGID=1000  # Group ID for the application process
       - TZ=UTC  # Timezone for the container
-      - FFMPEG_PATH=/usr/local/bin/jellyfin-ffmpeg  # Path to the FFmpeg binary. Options: /usr/local/bin/jellyfin-ffmpeg (default) or /usr/local/bin/ffmpeg
+      - FFMPEG_PATH=/usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg  # Path to the FFmpeg binary. Options: /usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg (default) or /usr/local/bin/ffmpeg
     volumes:
       - "/containers/jellyfin:/config"
       - "/containers/jellyfin/cache:/cache" # optional
@@ -68,7 +112,7 @@ DIRECTOR_PROJECT=jellyfin
 PUID=1000
 PGID=1000
 TZ=UTC
-FFMPEG_PATH=/usr/local/bin/jellyfin-ffmpeg
+FFMPEG_PATH=/usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg
 ```
 
 **appjail-director.yml**:
@@ -141,6 +185,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Jellyfin** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install jellyfin
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -157,7 +209,7 @@ services:
       - PUID=1000
       - PGID=1000
       - TZ=UTC
-      - FFMPEG_PATH=/usr/local/bin/jellyfin-ffmpeg
+      - FFMPEG_PATH=/usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg
     volumes:
       - "/containers/jellyfin:/config"
       - "/containers/jellyfin/cache:/cache"
@@ -177,7 +229,7 @@ Open `http://<server>:8096` from another machine (the server's own browser can't
 | `PUID` | `1000` | User ID for the application process |
 | `PGID` | `1000` | Group ID for the application process |
 | `TZ` | `UTC` | Timezone for the container |
-| `FFMPEG_PATH` | `/usr/local/bin/jellyfin-ffmpeg` | Path to the FFmpeg binary. Options: /usr/local/bin/jellyfin-ffmpeg (default) or /usr/local/bin/ffmpeg |
+| `FFMPEG_PATH` | `/usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg` | Path to the FFmpeg binary. Options: /usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg (default) or /usr/local/bin/ffmpeg |
 
 ### Volumes
 
@@ -194,55 +246,12 @@ Open `http://<server>:8096` from another machine (the server's own browser can't
 |------|----------|-------------|
 | `8096` | TCP | Web UI |
 
-## FFmpeg vs. Jellyfin-FFmpeg
-
-This image includes both standard `ffmpeg` and `jellyfin-ffmpeg`. By default,
-it uses `jellyfin-ffmpeg` (via the `FFMPEG_PATH` environment variable).
-
-**Why use jellyfin-ffmpeg?**
-While raw encoding performance is similar, `jellyfin-ffmpeg` includes critical
-patches for **HDR to SDR tone mapping** (specifically the `tonemapx` filter).
-Stock FFmpeg lacks a proper BT.2390 implementation, which results in "washed
-out" or blown-out colors when serving HDR10 content to SDR displays.
-
-**Port Status**
-Note that `jellyfin-ffmpeg` is not currently in the official FreeBSD ports
-tree, but it is provided in this image to ensure a high-quality transcoding
-experience identical to the official Jellyfin Linux distributions.
-
-## Hardware Acceleration (VAAPI)
-
-Intel iGPU hardware transcoding is supported via VAAPI. The image includes
-`libva`, `libva-intel-media-driver`, and `gmmlib`.
-
-**Host setup required** — the GPU must be enabled and a devfs ruleset must
-expose the DRI devices into the jail:
-
-1. Install the DRM kernel module and firmware:
-   ```
-   pkg install drm-kmod libva-intel-media-driver gmmlib
-   echo 'kld_list="i915kms"' >> /etc/rc.conf
-   kldload i915kms
-   ```
-
-2. Add a devfs ruleset to `/etc/devfs.rules`:
-   ```
-   [devfsrules_jails_gpu=61182]
-   add include $devfsrules_hide_all
-   add include $devfsrules_unhide_basic
-   add include $devfsrules_unhide_login
-   add path 'bpf*' unhide
-   add path 'dri' unhide
-   add path 'dri/*' unhide mode 0666
-   add path 'drm*' unhide mode 0666
-   ```
-
-3. Configure the jail to use ruleset `61182` and enable `allow.mlock`
-   (already set in the example compose above).
-
-4. In Jellyfin: **Dashboard → Playback → Transcoding** → set Hardware
-   acceleration to **VAAPI**, device `/dev/dri/renderD128`.
-
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **FreeBSD Latest**. Jellyfin with jellyfin-ffmpeg v8. | Most users — recommended. |
+| `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
