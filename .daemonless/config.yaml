@@ -2,9 +2,10 @@ icon: ':simple-jellyfin:'
 cit:
   mode: screenshot
   port: 8096
+  health: /Startup/Configuration
   wait: 300
   ready: "Startup complete"
-  screenshot_wait: 10
+  screenshot_wait: 12
   annotations:
     - org.freebsd.jail.allow.mlock=true
 
@@ -13,11 +14,11 @@ build:
     - amd64
     - aarch64
   variants:
-    # no quarterly build: jellyfin-ffmpeg7 pkg is latest-only
+    # no quarterly build: jellyfin 12.x pkg is latest-only on aarch64
     - tag: pkg-latest
       containerfile: Containerfile.pkg
       args:
         BASE_VERSION: "15.1-latest"
       aliases: ["latest", "pkg"]
       default: true
-      tag_desc: "**FreeBSD Latest**. Jellyfin plus the jellyfin-ffmpeg7 package (not in quarterly)."
+      tag_desc: "**FreeBSD Latest**. Jellyfin with jellyfin-ffmpeg v8."

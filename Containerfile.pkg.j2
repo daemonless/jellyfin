@@ -1,13 +1,13 @@
 {%- set va_deps = "libva mesa-dri" -%}
 {%- set va_deps_amd64 = "libva-intel-media-driver gmmlib" -%}
-# jellyfin-ffmpeg7 pkg exists only in the latest branch
+# jellyfin 12.x pkg is latest-only on aarch64
 ARG BASE_VERSION=15.1-latest
 
 FROM ghcr.io/daemonless/base-exec:${BASE_VERSION}
 
 ARG FREEBSD_ARCH=amd64
 ARG PKG_NAME=jellyfin
-ARG PACKAGES="${PKG_NAME} jellyfin-ffmpeg7 ffmpeg {{ va_deps }}"
+ARG PACKAGES="${PKG_NAME} jellyfin-ffmpeg ffmpeg {{ va_deps }}"
 ARG PACKAGES_AMD64="{{ va_deps_amd64 }}"
 ARG UPSTREAM_URL="https://api.github.com/repos/jellyfin/jellyfin/releases/latest"
 ARG UPSTREAM_JQ=".tag_name"
@@ -50,6 +50,8 @@ LABEL org.opencontainers.image.title="{{ title }}" \
 RUN if [ "${FREEBSD_ARCH}" = "amd64" ]; then VA_EXTRA="${PACKAGES_AMD64}"; else VA_EXTRA=""; fi && \
     pkg update && \
     pkg install -y ${PACKAGES} ${VA_EXTRA} && \
+    ln -sf /usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg /usr/local/bin/jellyfin-ffmpeg && \
+    ln -sf /usr/local/lib/jellyfin-ffmpeg8/bin/ffprobe /usr/local/bin/jellyfin-ffprobe && \
     mkdir -p /app /config /cache /media && \
     pkg info ${PKG_NAME} | sed -n 's/.*Version.*: *//p' > /app/version && \
     pkg clean -ay && \

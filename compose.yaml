@@ -25,9 +25,10 @@ x-daemonless:
     out" or blown-out colors when serving HDR10 content to SDR displays.
 
     **Port Status**
-    Note that `jellyfin-ffmpeg` is not currently in the official FreeBSD ports
-    tree, but it is provided in this image to ensure a high-quality transcoding
-    experience identical to the official Jellyfin Linux distributions.
+    Both `jellyfin` and `jellyfin-ffmpeg` (v8) are installed from the official
+    FreeBSD ports tree (`/usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg`). For
+    backwards compatibility, `/usr/local/bin/jellyfin-ffmpeg` is symlinked to
+    the v8 binary.
 
     ## Hardware Acceleration (VAAPI)
 
@@ -67,7 +68,7 @@ x-daemonless:
       PUID: "User ID for the application process"
       PGID: "Group ID for the application process"
       TZ: "Timezone for the container"
-      FFMPEG_PATH: "Path to the FFmpeg binary. Options: /usr/local/bin/jellyfin-ffmpeg (default) or /usr/local/bin/ffmpeg"
+      FFMPEG_PATH: "Path to the FFmpeg binary. Options: /usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg (default) or /usr/local/bin/ffmpeg"
     volumes:
       /config: "Configuration directory"
       /cache:
@@ -95,7 +96,7 @@ services:
       - PUID=1000
       - PGID=1000
       - TZ=UTC
-      - FFMPEG_PATH=/usr/local/bin/jellyfin-ffmpeg
+      - FFMPEG_PATH=/usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg
 
     volumes:
       - /path/to/containers/jellyfin:/config
