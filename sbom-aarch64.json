@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-18T23:34:36Z",
+  "generated": "2026-12-27T20:04:11Z",
   "image": "jellyfin",
   "tags": {
     "pkg-latest-aarch64": {
       "app_version": "12.4",
       "arch": "aarch64",
-      "generated": "2026-12-18T23:32:56Z",
+      "generated": "2026-12-27T20:02:23Z",
       "packages": {
         "dotnet": [
           {
@@ -820,7 +820,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -1278,7 +1278,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -1293,7 +1293,7 @@
               "APACHE20"
             ],
             "name": "libglvnd",
-            "version": "1.7.0"
+            "version": "1.7.1"
           },
           {
             "licenses": [
@@ -1354,7 +1354,7 @@
           },
           {
             "licenses": [
-              "BSD3CLAUSE"
+              "BSD-3-Clause"
             ],
             "name": "libopenmpt",
             "version": "0.8.10_1"
@@ -1364,7 +1364,7 @@
               "MIT"
             ],
             "name": "libpciaccess",
-            "version": "0.19"
+            "version": "0.19.1"
           },
           {
             "licenses": [
@@ -1385,7 +1385,7 @@
               "LGPL20"
             ],
             "name": "librsvg2-rust",
-            "version": "2.63.4_1"
+            "version": "2.63.4_2"
           },
           {
             "licenses": [
@@ -1728,7 +1728,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49_1"
+            "version": "10.50"
           },
           {
             "licenses": [
@@ -1757,7 +1757,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.3"
+            "version": "0.1.5"
           },
           {
             "licenses": [
