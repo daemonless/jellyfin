@@ -23,22 +23,17 @@ x-daemonless:
       reason: "Hardware-accelerated VA-API video transcoding"
       hint: "Enable VA-API in Jellyfin under Dashboard -> Playback -> Transcoding (/dev/dri/renderD128)."
   notes: |
-    ## FFmpeg vs. Jellyfin-FFmpeg
+    ## Jellyfin-FFmpeg
 
-    This image includes both standard `ffmpeg` and `jellyfin-ffmpeg`. By default,
-    it uses `jellyfin-ffmpeg` (via the `FFMPEG_PATH` environment variable).
+    This image ships `jellyfin-ffmpeg` (v8) exclusively at
+    `/usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg` (with `/usr/local/bin/jellyfin-ffmpeg`
+    and `/usr/local/bin/ffmpeg` symlinked to it for backwards compatibility).
 
-    **Why use jellyfin-ffmpeg?**
-    While raw encoding performance is similar, `jellyfin-ffmpeg` includes critical
-    patches for **HDR to SDR tone mapping** (specifically the `tonemapx` filter).
-    Stock FFmpeg lacks a proper BT.2390 implementation, which results in "washed
-    out" or blown-out colors when serving HDR10 content to SDR displays.
-
-    **Port Status**
-    Both `jellyfin` and `jellyfin-ffmpeg` (v8) are installed from the official
-    FreeBSD ports tree (`/usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg`). For
-    backwards compatibility, `/usr/local/bin/jellyfin-ffmpeg` is symlinked to
-    the v8 binary.
+    **Why jellyfin-ffmpeg?**
+    `jellyfin-ffmpeg` includes Jellyfin's patches for **HDR to SDR tone mapping**
+    (specifically the `tonemapx` filter) and VA-API hardware transcoding. Stock
+    FFmpeg lacks a proper BT.2390 implementation, which results in "washed out"
+    or blown-out colors when serving HDR10 content to SDR displays.
 
     ## Hardware Acceleration (VA-API)
 
@@ -74,7 +69,7 @@ x-daemonless:
       PUID: "User ID for the application process"
       PGID: "Group ID for the application process"
       TZ: "Timezone for the container"
-      FFMPEG_PATH: "Path to the FFmpeg binary. Options: /usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg (default) or /usr/local/bin/ffmpeg"
+      FFMPEG_PATH: "Path to the FFmpeg binary (default: /usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg)"
     volumes:
       /config: "Configuration directory"
       /cache:

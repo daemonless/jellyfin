@@ -1,8 +1,11 @@
 #!/bin/sh
 
+# Keep Mesa VA-API shader cache inside the writable /cache volume.
+export XDG_CACHE_HOME="${XDG_CACHE_HOME:-/cache}"
+
 # Use jellyfin-ffmpeg v8 by default if not specified
 FFMPEG_PATH="${FFMPEG_PATH:-/usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg}"
-if [ "${FFMPEG_PATH}" = "/usr/local/bin/jellyfin-ffmpeg" ] && [ -L "${FFMPEG_PATH}" ]; then
+if [ -L "${FFMPEG_PATH}" ]; then
     FFMPEG_PATH=$(readlink -f "${FFMPEG_PATH}")
 fi
 
