@@ -19,22 +19,17 @@ Volunteer-built media solution that puts you in control — stream to any device
 | **Source** | [https://github.com/jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) |
 | **Website** | [https://jellyfin.org/](https://jellyfin.org/) |
 
-## FFmpeg vs. Jellyfin-FFmpeg
+## Jellyfin-FFmpeg
 
-This image includes both standard `ffmpeg` and `jellyfin-ffmpeg`. By default,
-it uses `jellyfin-ffmpeg` (via the `FFMPEG_PATH` environment variable).
+This image ships `jellyfin-ffmpeg` (v8) exclusively at
+`/usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg` (with `/usr/local/bin/jellyfin-ffmpeg`
+and `/usr/local/bin/ffmpeg` symlinked to it for backwards compatibility).
 
-**Why use jellyfin-ffmpeg?**
-While raw encoding performance is similar, `jellyfin-ffmpeg` includes critical
-patches for **HDR to SDR tone mapping** (specifically the `tonemapx` filter).
-Stock FFmpeg lacks a proper BT.2390 implementation, which results in "washed
-out" or blown-out colors when serving HDR10 content to SDR displays.
-
-**Port Status**
-Both `jellyfin` and `jellyfin-ffmpeg` (v8) are installed from the official
-FreeBSD ports tree (`/usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg`). For
-backwards compatibility, `/usr/local/bin/jellyfin-ffmpeg` is symlinked to
-the v8 binary.
+**Why jellyfin-ffmpeg?**
+`jellyfin-ffmpeg` includes Jellyfin's patches for **HDR to SDR tone mapping**
+(specifically the `tonemapx` filter) and VA-API hardware transcoding. Stock
+FFmpeg lacks a proper BT.2390 implementation, which results in "washed out"
+or blown-out colors when serving HDR10 content to SDR displays.
 
 ## Hardware Acceleration (VA-API)
 
@@ -82,7 +77,7 @@ services:
       - PUID=1000  # User ID for the application process
       - PGID=1000  # Group ID for the application process
       - TZ=UTC  # Timezone for the container
-      - FFMPEG_PATH=/usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg  # Path to the FFmpeg binary. Options: /usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg (default) or /usr/local/bin/ffmpeg
+      - FFMPEG_PATH=/usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg  # Path to the FFmpeg binary (default: /usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg)
     volumes:
       - "/containers/jellyfin:/config"
       - "/containers/jellyfin/cache:/cache" # optional
@@ -225,7 +220,7 @@ Open `http://<server>:8096` from another machine (the server's own browser can't
 | `PUID` | `1000` | User ID for the application process |
 | `PGID` | `1000` | Group ID for the application process |
 | `TZ` | `UTC` | Timezone for the container |
-| `FFMPEG_PATH` | `/usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg` | Path to the FFmpeg binary. Options: /usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg (default) or /usr/local/bin/ffmpeg |
+| `FFMPEG_PATH` | `/usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg` | Path to the FFmpeg binary (default: /usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg) |
 
 ### Volumes
 
