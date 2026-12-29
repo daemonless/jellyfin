@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-27T20:04:11Z",
+  "generated": "2026-12-29T20:39:26Z",
   "image": "jellyfin",
   "tags": {
     "pkg-latest-aarch64": {
       "app_version": "12.4",
       "arch": "aarch64",
-      "generated": "2026-12-27T20:02:23Z",
+      "generated": "2026-12-29T20:37:56Z",
       "packages": {
         "dotnet": [
           {
@@ -525,252 +525,231 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-audit-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-blocklist",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-bzip2-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-certctl",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-clibs",
-            "version": "15.1p4"
-          },
-          {
-            "licenses": [
-              "CDDL-1.0"
-            ],
-            "name": "FreeBSD-ctf-lib",
-            "version": "15.1"
-          },
-          {
-            "licenses": [
-              "BSD2CLAUSE"
-            ],
-            "name": "FreeBSD-devmatch",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD-3-Clause"
             ],
             "name": "FreeBSD-dhclient",
-            "version": "15.1p4"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-fetch",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1p8"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libarchive",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libbsdstat",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libcasper",
-            "version": "15.1p4"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libexecinfo",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libldns",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libmagic",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-libucl",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-locales",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-mtree",
-            "version": "15.1p2"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-ncurses-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-openssl-lib",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pam-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-pkg-bootstrap",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-rc",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-resolvconf",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p8"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-tcpd",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-ufs-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p8"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-xz-lib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "CDDL-1.0"
             ],
             "name": "FreeBSD-zfs-lib",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "Zlib"
             ],
             "name": "FreeBSD-zlib",
-            "version": "15.1"
+            "version": "15.2"
           },
           {
             "licenses": [
               "PD"
             ],
             "name": "FreeBSD-zoneinfo",
-            "version": "15.1p7"
+            "version": "15.2"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-zstd-lib",
-            "version": "15.1"
-          },
-          {
-            "licenses": [
-              "BSD3CLAUSE"
-            ],
-            "name": "Imath",
-            "version": "3.2.3_1"
+            "version": "15.2"
           },
           {
             "licenses": [
@@ -778,35 +757,6 @@
             ],
             "name": "alsa-lib",
             "version": "1.2.16.1_1"
-          },
-          {
-            "licenses": [
-              "BSD2CLAUSE"
-            ],
-            "name": "aom",
-            "version": "3.15.3_1"
-          },
-          {
-            "licenses": [
-              "GPLv3+"
-            ],
-            "name": "bash",
-            "version": "5.3.20_1"
-          },
-          {
-            "licenses": [
-              "GPLv3",
-              "LGPL3"
-            ],
-            "name": "binutils",
-            "version": "2.44_2,1"
-          },
-          {
-            "licenses": [
-              "BSL"
-            ],
-            "name": "boost-libs",
-            "version": "1.92.0"
           },
           {
             "licenses": [
@@ -883,17 +833,9 @@
           },
           {
             "licenses": [
-              "LGPL3+",
-              "GPLv3+"
-            ],
-            "name": "ffmpeg",
-            "version": "9.0.2_5,1"
-          },
-          {
-            "licenses": [
               "LGPL21",
-              "BSD3CLAUSE",
               "GPLv2",
+              "BSD3CLAUSE",
               "GFDL"
             ],
             "name": "flac",
@@ -923,21 +865,6 @@
           },
           {
             "licenses": [
-              "GPLv3",
-              "GPLv3RLE"
-            ],
-            "name": "gcc14",
-            "version": "14.2.0_8"
-          },
-          {
-            "licenses": [
-              "LGPL20+"
-            ],
-            "name": "gdk-pixbuf2",
-            "version": "2.44.1_1"
-          },
-          {
-            "licenses": [
               "LGPL21+",
               "GPLv3+"
             ],
@@ -962,9 +889,9 @@
             "licenses": [
               "BSD2CLAUSE",
               "MIT",
-              "APACHE20",
+              "GPLv3+",
               "BSD3CLAUSE",
-              "GPLv3+"
+              "APACHE20"
             ],
             "name": "glslang",
             "version": "16.7.0_1"
@@ -1010,13 +937,6 @@
           },
           {
             "licenses": [
-              "APACHE20"
-            ],
-            "name": "highway",
-            "version": "1.4.0"
-          },
-          {
-            "licenses": [
               "GPL-2.0-or-later"
             ],
             "name": "hwdata",
@@ -1054,8 +974,8 @@
           },
           {
             "licenses": [
-              "BSD3CLAUSE",
-              "GPLv2"
+              "GPLv2",
+              "BSD3CLAUSE"
             ],
             "name": "jellyfin",
             "version": "12.4"
@@ -1172,13 +1092,6 @@
             "licenses": [
               "MIT"
             ],
-            "name": "libXft",
-            "version": "2.3.9"
-          },
-          {
-            "licenses": [
-              "MIT"
-            ],
             "name": "libXrandr",
             "version": "1.5.5_1"
           },
@@ -1219,13 +1132,6 @@
           },
           {
             "licenses": [
-              "LGPL21+"
-            ],
-            "name": "libdatrie",
-            "version": "0.2.14_1"
-          },
-          {
-            "licenses": [
               "MIT"
             ],
             "name": "libdeflate",
@@ -1244,20 +1150,6 @@
             ],
             "name": "libdrm",
             "version": "2.4.134,1"
-          },
-          {
-            "licenses": [
-              "GPLv2"
-            ],
-            "name": "libdvdnav",
-            "version": "7.0.0"
-          },
-          {
-            "licenses": [
-              "GPLv2"
-            ],
-            "name": "libdvdread",
-            "version": "7.1.1"
           },
           {
             "licenses": [
@@ -1318,13 +1210,6 @@
           },
           {
             "licenses": [
-              "BSD3CLAUSE"
-            ],
-            "name": "libjxl",
-            "version": "0.13.0_1"
-          },
-          {
-            "licenses": [
               "BSD2CLAUSE",
               "GPLv2"
             ],
@@ -1382,13 +1267,6 @@
           },
           {
             "licenses": [
-              "LGPL20"
-            ],
-            "name": "librsvg2-rust",
-            "version": "2.63.4_2"
-          },
-          {
-            "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "libsamplerate",
@@ -1432,24 +1310,10 @@
           },
           {
             "licenses": [
-              "LGPL21+"
-            ],
-            "name": "libthai",
-            "version": "0.1.30"
-          },
-          {
-            "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "libtheora",
             "version": "1.2.0_1"
-          },
-          {
-            "licenses": [
-              "BSD2CLAUSE"
-            ],
-            "name": "libudev-devd",
-            "version": "0.7.0"
           },
           {
             "licenses": [
@@ -1491,14 +1355,6 @@
             ],
             "name": "libunwind-devel",
             "version": "g20261130"
-          },
-          {
-            "licenses": [
-              "LGPL21",
-              "GPLv2"
-            ],
-            "name": "libv4l",
-            "version": "1.23.0_5"
           },
           {
             "licenses": [
@@ -1626,24 +1482,10 @@
           },
           {
             "licenses": [
-              "LGPL3+"
-            ],
-            "name": "mpc",
-            "version": "1.4.1"
-          },
-          {
-            "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "mpdecimal",
             "version": "4.0.1"
-          },
-          {
-            "licenses": [
-              "LGPL3+"
-            ],
-            "name": "mpfr",
-            "version": "4.2.2,1"
           },
           {
             "licenses": [
@@ -1654,8 +1496,8 @@
           },
           {
             "licenses": [
-              "GPLv2+",
-              "LGPL3"
+              "LGPL3",
+              "GPLv2+"
             ],
             "name": "nettle",
             "version": "3.10.2_1"
@@ -1676,31 +1518,10 @@
           },
           {
             "licenses": [
-              "BSD3CLAUSE"
-            ],
-            "name": "openblas",
-            "version": "0.3.34_2,2"
-          },
-          {
-            "licenses": [
               "APACHE20"
             ],
             "name": "opencl",
             "version": "3.1.1_1"
-          },
-          {
-            "licenses": [
-              "BSD3CLAUSE"
-            ],
-            "name": "openexr",
-            "version": "3.4.19_1"
-          },
-          {
-            "licenses": [
-              "BSD2CLAUSE"
-            ],
-            "name": "openjph",
-            "version": "0.33.0"
           },
           {
             "licenses": [
@@ -1715,13 +1536,6 @@
             ],
             "name": "p11-kit",
             "version": "0.26.6_1"
-          },
-          {
-            "licenses": [
-              "LGPL21+"
-            ],
-            "name": "pango",
-            "version": "1.59.0"
           },
           {
             "licenses": [
@@ -1775,24 +1589,10 @@
           },
           {
             "licenses": [
-              "BSL"
-            ],
-            "name": "py312-boost-libs",
-            "version": "1.92.0"
-          },
-          {
-            "licenses": [
               "MIT"
             ],
             "name": "py312-dbus",
             "version": "1.4.0_1"
-          },
-          {
-            "licenses": [
-              "BSD3CLAUSE"
-            ],
-            "name": "py312-numpy",
-            "version": "2.4.6_2,1"
           },
           {
             "licenses": [
@@ -1861,13 +1661,6 @@
           },
           {
             "licenses": [
-              "GPLv2"
-            ],
-            "name": "shared-mime-info",
-            "version": "2.4_2"
-          },
-          {
-            "licenses": [
               "ISCL"
             ],
             "name": "sndio",
@@ -1896,13 +1689,6 @@
           },
           {
             "licenses": [
-              "LGPL21"
-            ],
-            "name": "srt",
-            "version": "1.5.7_1"
-          },
-          {
-            "licenses": [
               "BSD2CLAUSE",
               "MIT",
               "BSD3CLAUSE"
@@ -1923,13 +1709,6 @@
             ],
             "name": "tinyxml2",
             "version": "11.0.0_2,1"
-          },
-          {
-            "licenses": [
-              "BSD2CLAUSE+PATENT"
-            ],
-            "name": "vmaf",
-            "version": "3.2.1"
           },
           {
             "licenses": [
@@ -1975,8 +1754,8 @@
           },
           {
             "licenses": [
-              "BSD3CLAUSE",
-              "GPLv2"
+              "GPLv2",
+              "BSD3CLAUSE"
             ],
             "name": "zstd",
             "version": "1.6.0_1"
@@ -1991,16 +1770,6 @@
             "name": "PyGObject",
             "purl": "",
             "version": "3.58.1"
-          },
-          {
-            "name": "example",
-            "purl": "",
-            "version": "21.12"
-          },
-          {
-            "name": "numpy",
-            "purl": "",
-            "version": "2.4.6"
           },
           {
             "name": "packaging",
@@ -2024,15 +1793,15 @@
       "source": "pkg",
       "summary": {
         "dotnet": 102,
-        "freebsd": 203,
+        "freebsd": 172,
         "go": 0,
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 6,
+        "python": 4,
         "ruby": 0,
         "rust": 0,
-        "total": 311
+        "total": 278
       }
     }
   }
