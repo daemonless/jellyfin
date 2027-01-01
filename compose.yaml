@@ -3,7 +3,7 @@ name: jellyfin
 x-daemonless:
   title: "Jellyfin"
   icon: ":simple-jellyfin:"
-  category: "Media Servers"
+  category: "Media & Photos"
   description: "Volunteer-built media solution that puts you in control — stream to any device from your own server, with no strings attached."
   upstream_url: "https://github.com/jellyfin/jellyfin"
   web_url: "https://jellyfin.org/"
