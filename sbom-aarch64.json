@@ -1,524 +1,13 @@
 {
-  "generated": "2026-12-29T20:39:26Z",
+  "generated": "2027-01-02T09:34:59Z",
   "image": "jellyfin",
   "tags": {
     "pkg-latest-aarch64": {
       "app_version": "12.4",
       "arch": "aarch64",
-      "generated": "2026-12-29T20:37:56Z",
+      "generated": "2027-01-02T09:33:38Z",
       "packages": {
-        "dotnet": [
-          {
-            "name": "AsyncKeyedLock",
-            "purl": "",
-            "version": "8.0.2"
-          },
-          {
-            "name": "BDInfo",
-            "purl": "",
-            "version": "0.8.0"
-          },
-          {
-            "name": "BitFaster.Caching",
-            "purl": "",
-            "version": "2.6.1"
-          },
-          {
-            "name": "BlurHashSharp",
-            "purl": "",
-            "version": "1.4.0-pre.1"
-          },
-          {
-            "name": "BlurHashSharp.SkiaSharp",
-            "purl": "",
-            "version": "1.4.0-pre.1"
-          },
-          {
-            "name": "CommandLineParser",
-            "purl": "",
-            "version": "2.9.1"
-          },
-          {
-            "name": "Diacritics",
-            "purl": "",
-            "version": "4.1.8"
-          },
-          {
-            "name": "DiscUtils.Core",
-            "purl": "",
-            "version": "0.16.13"
-          },
-          {
-            "name": "DiscUtils.Iso9660",
-            "purl": "",
-            "version": "0.16.13"
-          },
-          {
-            "name": "DiscUtils.Streams",
-            "purl": "",
-            "version": "0.16.13"
-          },
-          {
-            "name": "DiscUtils.Udf",
-            "purl": "",
-            "version": "0.16.13"
-          },
-          {
-            "name": "DotNet.Glob",
-            "purl": "",
-            "version": "3.1.3"
-          },
-          {
-            "name": "Emby.Photos",
-            "purl": "",
-            "version": "1.0.0"
-          },
-          {
-            "name": "Emby.Server.Implementations",
-            "purl": "",
-            "version": "1.0.0"
-          },
-          {
-            "name": "ExCSS",
-            "purl": "",
-            "version": "4.3.1"
-          },
-          {
-            "name": "HarfBuzzSharp",
-            "purl": "",
-            "version": "8.3.1.5"
-          },
-          {
-            "name": "ICU4N",
-            "purl": "",
-            "version": "60.1.0-alpha.356"
-          },
-          {
-            "name": "ICU4N.Transliterator",
-            "purl": "",
-            "version": "60.1.0-alpha.356"
-          },
-          {
-            "name": "Ignore",
-            "purl": "",
-            "version": "0.2.1"
-          },
-          {
-            "name": "J2N",
-            "purl": "",
-            "version": "2.0.0"
-          },
-          {
-            "name": "Jellyfin.Api",
-            "purl": "",
-            "version": "1.0.0"
-          },
-          {
-            "name": "Jellyfin.Common",
-            "purl": "",
-            "version": "12.4.0"
-          },
-          {
-            "name": "Jellyfin.Controller",
-            "purl": "",
-            "version": "12.4.0"
-          },
-          {
-            "name": "Jellyfin.Data",
-            "purl": "",
-            "version": "12.4.0"
-          },
-          {
-            "name": "Jellyfin.Database.Implementations",
-            "purl": "",
-            "version": "1.0.0"
-          },
-          {
-            "name": "Jellyfin.Database.Providers.Sqlite",
-            "purl": "",
-            "version": "1.0.0"
-          },
-          {
-            "name": "Jellyfin.Drawing",
-            "purl": "",
-            "version": "1.0.0"
-          },
-          {
-            "name": "Jellyfin.Drawing.Skia",
-            "purl": "",
-            "version": "1.0.0"
-          },
-          {
-            "name": "Jellyfin.Extensions",
-            "purl": "",
-            "version": "12.4.0"
-          },
-          {
-            "name": "Jellyfin.LiveTv",
-            "purl": "",
-            "version": "1.0.0"
-          },
-          {
-            "name": "Jellyfin.MediaEncoding.Hls",
-            "purl": "",
-            "version": "1.0.0"
-          },
-          {
-            "name": "Jellyfin.MediaEncoding.Keyframes",
-            "purl": "",
-            "version": "1.0.0"
-          },
-          {
-            "name": "Jellyfin.Model",
-            "purl": "",
-            "version": "12.4.0"
-          },
-          {
-            "name": "Jellyfin.Naming",
-            "purl": "",
-            "version": "12.4.0"
-          },
-          {
-            "name": "Jellyfin.Networking",
-            "purl": "",
-            "version": "1.0.0"
-          },
-          {
-            "name": "Jellyfin.Server.Implementations",
-            "purl": "",
-            "version": "1.0.0"
-          },
-          {
-            "name": "Jellyfin.XmlTv",
-            "purl": "",
-            "version": "10.12.0-pre1"
-          },
-          {
-            "name": "LrcParser",
-            "purl": "",
-            "version": "2025.623.0"
-          },
-          {
-            "name": "MediaBrowser.LocalMetadata",
-            "purl": "",
-            "version": "1.0.0"
-          },
-          {
-            "name": "MediaBrowser.MediaEncoding",
-            "purl": "",
-            "version": "1.0.0"
-          },
-          {
-            "name": "MediaBrowser.Providers",
-            "purl": "",
-            "version": "1.0.0"
-          },
-          {
-            "name": "MediaBrowser.XbmcMetadata",
-            "purl": "",
-            "version": "1.0.0"
-          },
-          {
-            "name": "MetaBrainz.Common",
-            "purl": "",
-            "version": "4.1.1"
-          },
-          {
-            "name": "MetaBrainz.Common.Json",
-            "purl": "",
-            "version": "7.2.0"
-          },
-          {
-            "name": "MetaBrainz.MusicBrainz",
-            "purl": "",
-            "version": "8.0.1"
-          },
-          {
-            "name": "Microsoft.AspNetCore.App.Runtime.freebsd.15-arm64",
-            "purl": "",
-            "version": "10.0.15"
-          },
-          {
-            "name": "Microsoft.Data.Sqlite.Core",
-            "purl": "",
-            "version": "10.0.14"
-          },
-          {
-            "name": "Microsoft.EntityFrameworkCore",
-            "purl": "",
-            "version": "10.0.14"
-          },
-          {
-            "name": "Microsoft.EntityFrameworkCore.Abstractions",
-            "purl": "",
-            "version": "10.0.14"
-          },
-          {
-            "name": "Microsoft.EntityFrameworkCore.Relational",
-            "purl": "",
-            "version": "10.0.14"
-          },
-          {
-            "name": "Microsoft.EntityFrameworkCore.Sqlite.Core",
-            "purl": "",
-            "version": "10.0.14"
-          },
-          {
-            "name": "Microsoft.Extensions.DependencyModel",
-            "purl": "",
-            "version": "10.0.14"
-          },
-          {
-            "name": "Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore",
-            "purl": "",
-            "version": "10.0.14"
-          },
-          {
-            "name": "Microsoft.NETCore.App.Runtime.freebsd.15-arm64",
-            "purl": "",
-            "version": "10.0.15"
-          },
-          {
-            "name": "Microsoft.OpenApi",
-            "purl": "",
-            "version": "2.7.5"
-          },
-          {
-            "name": "Microsoft.Win32.SystemEvents",
-            "purl": "",
-            "version": "9.0.2"
-          },
-          {
-            "name": "Morestachio",
-            "purl": "",
-            "version": "5.0.1.670"
-          },
-          {
-            "name": "NEbml",
-            "purl": "",
-            "version": "1.1.0.5"
-          },
-          {
-            "name": "Newtonsoft.Json",
-            "purl": "",
-            "version": "13.0.4"
-          },
-          {
-            "name": "PDFtoImage",
-            "purl": "",
-            "version": "5.2.1"
-          },
-          {
-            "name": "PlaylistsNET",
-            "purl": "",
-            "version": "1.4.1"
-          },
-          {
-            "name": "Polly",
-            "purl": "",
-            "version": "8.7.0"
-          },
-          {
-            "name": "Polly.Core",
-            "purl": "",
-            "version": "8.7.0"
-          },
-          {
-            "name": "SQLitePCLRaw.bundle_e_sqlite3",
-            "purl": "",
-            "version": "2.1.13"
-          },
-          {
-            "name": "SQLitePCLRaw.core",
-            "purl": "",
-            "version": "2.1.13"
-          },
-          {
-            "name": "SQLitePCLRaw.provider.e_sqlite3",
-            "purl": "",
-            "version": "2.1.13"
-          },
-          {
-            "name": "Serilog",
-            "purl": "",
-            "version": "4.3.0"
-          },
-          {
-            "name": "Serilog.AspNetCore",
-            "purl": "",
-            "version": "10.0.0"
-          },
-          {
-            "name": "Serilog.Enrichers.Thread",
-            "purl": "",
-            "version": "4.0.0"
-          },
-          {
-            "name": "Serilog.Expressions",
-            "purl": "",
-            "version": "5.0.0"
-          },
-          {
-            "name": "Serilog.Extensions.Hosting",
-            "purl": "",
-            "version": "10.0.0"
-          },
-          {
-            "name": "Serilog.Extensions.Logging",
-            "purl": "",
-            "version": "10.0.0"
-          },
-          {
-            "name": "Serilog.Formatting.Compact",
-            "purl": "",
-            "version": "3.0.0"
-          },
-          {
-            "name": "Serilog.Settings.Configuration",
-            "purl": "",
-            "version": "10.0.1"
-          },
-          {
-            "name": "Serilog.Sinks.Async",
-            "purl": "",
-            "version": "2.1.0"
-          },
-          {
-            "name": "Serilog.Sinks.Console",
-            "purl": "",
-            "version": "6.1.1"
-          },
-          {
-            "name": "Serilog.Sinks.Debug",
-            "purl": "",
-            "version": "3.0.0"
-          },
-          {
-            "name": "Serilog.Sinks.File",
-            "purl": "",
-            "version": "7.0.0"
-          },
-          {
-            "name": "Serilog.Sinks.Graylog",
-            "purl": "",
-            "version": "3.1.1"
-          },
-          {
-            "name": "SharpCompress",
-            "purl": "",
-            "version": "0.50.4"
-          },
-          {
-            "name": "ShimSkiaSharp",
-            "purl": "",
-            "version": "3.7.0"
-          },
-          {
-            "name": "SkiaSharp",
-            "purl": "",
-            "version": "3.119.4"
-          },
-          {
-            "name": "SkiaSharp.HarfBuzz",
-            "purl": "",
-            "version": "3.119.4"
-          },
-          {
-            "name": "Svg.Custom",
-            "purl": "",
-            "version": "3.7.0"
-          },
-          {
-            "name": "Svg.Model",
-            "purl": "",
-            "version": "3.7.0"
-          },
-          {
-            "name": "Svg.Skia",
-            "purl": "",
-            "version": "3.7.0"
-          },
-          {
-            "name": "Swashbuckle.AspNetCore.ReDoc",
-            "purl": "",
-            "version": "10.2.3"
-          },
-          {
-            "name": "Swashbuckle.AspNetCore.Swagger",
-            "purl": "",
-            "version": "10.2.3"
-          },
-          {
-            "name": "Swashbuckle.AspNetCore.SwaggerGen",
-            "purl": "",
-            "version": "10.2.3"
-          },
-          {
-            "name": "Swashbuckle.AspNetCore.SwaggerUI",
-            "purl": "",
-            "version": "10.2.3"
-          },
-          {
-            "name": "System.Drawing.Common",
-            "purl": "",
-            "version": "9.0.2"
-          },
-          {
-            "name": "TMDbLib",
-            "purl": "",
-            "version": "3.0.0"
-          },
-          {
-            "name": "TagLibSharp",
-            "purl": "",
-            "version": "2.3.0"
-          },
-          {
-            "name": "UTF.Unknown",
-            "purl": "",
-            "version": "2.7.0"
-          },
-          {
-            "name": "Ude.NetStandard",
-            "purl": "",
-            "version": "1.2.0"
-          },
-          {
-            "name": "jellyfin",
-            "purl": "",
-            "version": "1.0.0"
-          },
-          {
-            "name": "libse",
-            "purl": "",
-            "version": "4.0.12"
-          },
-          {
-            "name": "prometheus-net",
-            "purl": "",
-            "version": "8.2.1"
-          },
-          {
-            "name": "prometheus-net.AspNetCore",
-            "purl": "",
-            "version": "8.2.1"
-          },
-          {
-            "name": "prometheus-net.DotNetRuntime",
-            "purl": "",
-            "version": "4.4.1"
-          },
-          {
-            "name": "z440.atl.core",
-            "purl": "",
-            "version": "7.18.0"
-          },
-          {
-            "name": "zlib.net-mutliplatform",
-            "purl": "",
-            "version": "1.0.8"
-          }
-        ],
+        "dotnet": [],
         "freebsd": [
           {
             "licenses": [
@@ -791,6 +280,13 @@
             "licenses": [
               "BSD2CLAUSE"
             ],
+            "name": "daemonless-tools",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
             "name": "dav1d",
             "version": "1.5.5_1"
           },
@@ -995,7 +491,7 @@
               "ZLIB"
             ],
             "name": "jpeg-turbo",
-            "version": "3.2.1_1"
+            "version": "3.2.2"
           },
           {
             "licenses": [
@@ -1009,7 +505,7 @@
               "MIT"
             ],
             "name": "krb5",
-            "version": "1.22.3_1"
+            "version": "1.22.5"
           },
           {
             "licenses": [
@@ -1221,14 +717,14 @@
               "BSD2CLAUSE"
             ],
             "name": "libmediainfo",
-            "version": "26.10"
+            "version": "26.12"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libnghttp2",
-            "version": "1.71.0_1"
+            "version": "1.72.0"
           },
           {
             "licenses": [
@@ -1242,7 +738,7 @@
               "BSD-3-Clause"
             ],
             "name": "libopenmpt",
-            "version": "0.8.10_1"
+            "version": "0.8.11"
           },
           {
             "licenses": [
@@ -1256,7 +752,7 @@
               "LGPL21+"
             ],
             "name": "libplacebo",
-            "version": "7.387.0"
+            "version": "7.387.0_1"
           },
           {
             "licenses": [
@@ -1417,7 +913,7 @@
               "ZLIB"
             ],
             "name": "libzen",
-            "version": "0.4.41.26.10,3"
+            "version": "0.4.42,3"
           },
           {
             "licenses": [
@@ -1457,7 +953,7 @@
               "BSD2CLAUSE"
             ],
             "name": "mediainfo",
-            "version": "26.10_1"
+            "version": "26.12"
           },
           {
             "licenses": [
@@ -1521,7 +1017,7 @@
               "APACHE20"
             ],
             "name": "opencl",
-            "version": "3.1.1_1"
+            "version": "3.1.3"
           },
           {
             "licenses": [
@@ -1564,7 +1060,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.4"
+            "version": "2.10.0"
           },
           {
             "licenses": [
@@ -1765,43 +1261,22 @@
         "java": [],
         "node": [],
         "php": [],
-        "python": [
-          {
-            "name": "PyGObject",
-            "purl": "",
-            "version": "3.58.1"
-          },
-          {
-            "name": "packaging",
-            "purl": "",
-            "version": "26.4"
-          },
-          {
-            "name": "pycairo",
-            "purl": "",
-            "version": "1.29.2"
-          },
-          {
-            "name": "setuptools",
-            "purl": "",
-            "version": "63.1.0"
-          }
-        ],
+        "python": [],
         "ruby": [],
         "rust": []
       },
       "source": "pkg",
       "summary": {
-        "dotnet": 102,
-        "freebsd": 172,
+        "dotnet": 0,
+        "freebsd": 173,
         "go": 0,
         "java": 0,
         "node": 0,
         "php": 0,
-        "python": 4,
+        "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 278
+        "total": 173
       }
     }
   }
