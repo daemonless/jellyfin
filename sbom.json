@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-29T20:03:37Z",
+  "generated": "2027-01-02T09:24:44Z",
   "image": "jellyfin",
   "tags": {
     "pkg-latest-amd64": {
       "app_version": "12.4",
       "arch": "amd64",
-      "generated": "2026-12-29T20:01:38Z",
+      "generated": "2027-01-02T09:23:42Z",
       "packages": {
         "dotnet": [
           {
@@ -608,6 +608,13 @@
             "licenses": [
               "BSD2CLAUSE"
             ],
+            "name": "FreeBSD-libcompiler_rt-dev",
+            "version": "15.2"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
             "name": "FreeBSD-libexecinfo",
             "version": "15.2"
           },
@@ -793,6 +800,13 @@
             ],
             "name": "curl",
             "version": "8.24.0"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "daemonless-tools",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -1228,7 +1242,7 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.11.1_1,1"
+            "version": "1.12.0,1"
           },
           {
             "licenses": [
@@ -1815,7 +1829,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 102,
-        "freebsd": 175,
+        "freebsd": 177,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -1823,7 +1837,7 @@
         "python": 4,
         "ruby": 0,
         "rust": 0,
-        "total": 281
+        "total": 283
       }
     }
   }
