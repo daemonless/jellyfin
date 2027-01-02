@@ -41,10 +41,16 @@ LABEL org.opencontainers.image.title="Jellyfin" \
 
 # Install from FreeBSD packages
 # libva-intel-media-driver is ONLY_FOR_ARCHS= amd64 i386; gmmlib is its dep.
-RUN if [ "${FREEBSD_ARCH}" = "amd64" ]; then VA_EXTRA="${PACKAGES_AMD64}"; else VA_EXTRA=""; fi && \
+# Temporarily strip unstripped debug_info from iHD_drv_video.so (~853 MB -> ~39 MB)
+# until the FreeBSD port strips it upstream.
+RUN if [ "${FREEBSD_ARCH}" = "amd64" ]; then VA_EXTRA="${PACKAGES_AMD64} FreeBSD-clang"; else VA_EXTRA=""; fi && \
     pkg-slim enable && \
     pkg update && \
     pkg install -y ${PACKAGES} ${VA_EXTRA} && \
+    if [ -f /usr/local/lib/dri/iHD_drv_video.so ]; then \
+        /usr/bin/strip --strip-unneeded /usr/local/lib/dri/iHD_drv_video.so && \
+        pkg delete -y FreeBSD-clang FreeBSD-lld; \
+    fi && \
     ln -sf /usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg /usr/local/bin/jellyfin-ffmpeg && \
     ln -sf /usr/local/lib/jellyfin-ffmpeg8/bin/ffprobe /usr/local/bin/jellyfin-ffprobe && \
     ln -sf /usr/local/lib/jellyfin-ffmpeg8/bin/ffmpeg /usr/local/bin/ffmpeg && \
